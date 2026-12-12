@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="OMAR ALTHEEBEH — IT Support, Data Entry and Web Development Portfolio">
+<title>OMAR ALTHEEBEH — Portfolio / Digital Profile</title>
+<style>
+:root{--bg:#080608;--panel:#13080d;--panel2:#0d070a;--text:#f7f1f2;--muted:#b6a5aa;--line:#48202a;--accent:#ff304f;--accent2:#ff8798;--max:1120px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#250812 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.top{position:sticky;top:0;z-index:5;background:#080608dc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}.navlinks{display:flex;align-items:center;gap:23px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}button,.btn{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:10px 15px;border-radius:11px;cursor:pointer;font-weight:650}.btn.primary{background:var(--accent);border-color:var(--accent);color:#061512}.hero{padding:105px 0 88px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center}.eyebrow{color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:2px;font-weight:750}.hero h1{font-size:clamp(42px,7vw,70px);line-height:1.08;letter-spacing:-2px;margin:17px 0}.hero h1 span{color:var(--accent)}.lead{color:var(--muted);font-size:18px;max-width:670px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-card{background:linear-gradient(145deg,#1a0a10,#0d1627);border:1px solid var(--line);border-radius:25px;padding:27px;box-shadow:0 24px 70px #0005}.avatar{width:78px;height:78px;border-radius:22px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#071522;font-size:30px;font-weight:900;margin-bottom:22px}.hero-card h3{margin:0 0 5px}.hero-card p{margin:0;color:var(--muted);font-size:14px}.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:24px}.quick div{padding:12px;background:#ffffff08;border:1px solid #ffffff0d;border-radius:13px}.quick b{display:block;color:var(--accent);font-size:18px}.quick small{color:var(--muted)}section{padding:65px 0}.section-head{margin-bottom:28px}.kicker{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:1.8px;font-weight:750}.section-head h2{font-size:clamp(28px,4vw,39px);margin:6px 0}.section-head p{color:var(--muted);margin:0;max-width:700px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(150deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:18px;padding:23px}.card .icon{font-size:24px}.card h3{margin:10px 0 5px}.card p{color:var(--muted);font-size:14px;margin:0}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.tag{font-size:12px;color:#c9d7eb;background:#ffffff0a;border:1px solid #ffffff12;padding:5px 9px;border-radius:999px}.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{padding:15px 16px;border-radius:13px;border:1px solid var(--line);background:#ffffff06}.skill b{display:block}.skill small{color:var(--muted)}.project{display:flex;flex-direction:column;min-height:235px}.project .status{font-size:11px;color:var(--accent);letter-spacing:1px;text-transform:uppercase;font-weight:750}.project .tags{margin-top:auto;padding-top:18px}.about{display:grid;grid-template-columns:1fr 1fr;gap:25px}.aboutbox{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:18px}.aboutbox p{color:var(--muted);margin-bottom:0}.timeline{border-left:1px solid #592532;padding-left:20px}.timeline h3{margin:0}.timeline p{margin:5px 0 18px;color:var(--muted);font-size:14px}.contact{background:linear-gradient(135deg,#14243b,#0e192b);border:1px solid var(--line);border-radius:23px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact p{color:var(--muted);margin:5px 0 0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}footer{padding:28px 0 40px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:65px}.muted{color:var(--muted)}[dir="rtl"] body{text-align:right}[dir="rtl"] .timeline{border-left:0;border-right:1px solid #592532;padding-left:0;padding-right:20px}[dir="rtl"] .navlinks{direction:rtl}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 55px;gap:28px}.grid{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.navlinks{gap:12px}.navlinks a:nth-child(3){display:none}.contact{align-items:flex-start;flex-direction:column}}@media(max-width:520px){.wrap{width:min(100% - 28px,var(--max))}nav{height:64px}.navlinks{gap:9px;font-size:12px}.navlinks a:nth-child(2),.navlinks a:nth-child(4){display:none}.hero h1{letter-spacing:-1px}.grid{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}.hero-card{padding:21px}section{padding:48px 0}}
+
+/* Motion + technology showcase */
+html{scroll-padding-top:82px}
+body:before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 15% 35%,#a80f2c30,transparent 27%),radial-gradient(circle at 85% 65%,#7d102926,transparent 28%);animation:ambient 16s ease-in-out infinite alternate}
+@keyframes ambient{from{transform:translate3d(-1%,0,0) scale(1)}to{transform:translate3d(2%,-1%,0) scale(1.06)}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.75,.25,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.card,.skill,.aboutbox,.hero-card{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.card:hover,.skill:hover,.aboutbox:hover,.hero-card:hover{transform:translateY(-6px);border-color:#ff304f88;box-shadow:0 18px 42px #0005}
+.hero-card{animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.hero .eyebrow{animation:fadeSlide .8s both}
+.hero h1{animation:fadeSlide .9s .1s both}
+.hero .lead{animation:fadeSlide .9s .2s both}
+.hero .actions{animation:fadeSlide .9s .3s both}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.tech-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.tech{display:flex;align-items:center;gap:12px;min-height:82px;padding:15px;background:linear-gradient(145deg,#190910,#10070b);border:1px solid var(--line);border-radius:16px;transition:transform .3s,border-color .3s,box-shadow .3s}
+.tech:hover{transform:translateY(-5px) scale(1.015);border-color:var(--accent);box-shadow:0 12px 30px #0005}
+.tech img{width:36px;height:36px;object-fit:contain;flex:0 0 36px}
+.tech .fallback{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:10px;background:#ffffff12;color:var(--accent);font-weight:900;font-size:13px}
+.tech b{display:block;font-size:14px}.tech small{color:var(--muted);font-size:11px}
+.subhead{font-size:19px;margin:30px 0 14px}
+.skill{display:flex;flex-direction:column;gap:4px}
+@media(max-width:800px){.tech-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.tech-grid{grid-template-columns:repeat(2,1fr)}.tech{padding:12px;gap:9px}.tech img,.tech .fallback{width:30px;height:30px;flex-basis:30px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+
+/* Expanded futuristic project showcase */
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;perspective:1200px}
+.project-grid .project{position:relative;overflow:hidden;isolation:isolate;min-height:440px;padding:18px;transform-style:preserve-3d;will-change:transform;transition:transform .22s ease,border-color .35s,box-shadow .35s}
+.project-grid .project:before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:radial-gradient(500px circle at var(--mx,50%) var(--my,0%),#ff304f25,transparent 42%);transition:opacity .35s}
+.project-grid .project:hover:before{opacity:1}
+.project-grid .project:hover{border-color:#ff304fa8;box-shadow:0 25px 65px #0008,0 0 28px #ff304f1a}
+.project-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:13px}.project-number{font:700 11px ui-monospace,monospace;letter-spacing:1.5px;color:#ff8798}.project .status{font-size:10px;letter-spacing:.8px}
+.project-visual{height:145px;border-radius:14px;margin-bottom:15px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:20px;border:1px solid #ffffff18;background:linear-gradient(135deg,#210b12,#13080d)}
+.project-visual:before,.project-visual:after{content:"";position:absolute;pointer-events:none}.project-visual:before{width:190px;height:190px;border:1px solid #ffffff18;border-radius:50%;right:-35px;top:-75px;box-shadow:0 0 0 18px #ffffff05,0 0 0 38px #ffffff04}.project-visual:after{inset:0;background:linear-gradient(115deg,transparent 20%,#ffffff0b 48%,transparent 72%);transform:translateX(-100%);transition:transform .8s}.project:hover .project-visual:after{transform:translateX(100%)}
+.project-visual span{font:700 10px ui-monospace,monospace;letter-spacing:2px;color:var(--accent);position:relative;z-index:1}.project-visual b{font-size:23px;line-height:1.02;letter-spacing:1px;position:relative;z-index:1;margin-top:8px}.project-visual i{position:absolute;right:20px;bottom:12px;font-size:48px;font-style:normal;color:#ff304f55}.visual-fabric{background:radial-gradient(circle at 80% 20%,#ff304f33,transparent 40%),linear-gradient(135deg,#142c39,#13080d)}.visual-pos{background:radial-gradient(circle at 80% 20%,#ff87983b,transparent 40%),linear-gradient(135deg,#172542,#13080d)}.visual-ai{background:radial-gradient(circle at 80% 20%,#b18aff38,transparent 40%),linear-gradient(135deg,#272044,#13080d)}.visual-secure{background:radial-gradient(circle at 80% 20%,#ff304f33,transparent 40%),linear-gradient(135deg,#123333,#13080d)}.visual-ads{background:radial-gradient(circle at 80% 20%,#ffbd6b30,transparent 40%),linear-gradient(135deg,#382b20,#13080d)}.visual-data{background:radial-gradient(circle at 80% 20%,#65a8ff30,transparent 40%),linear-gradient(135deg,#172e48,#13080d)}.visual-web{background:radial-gradient(circle at 80% 20%,#ff83c530,transparent 40%),linear-gradient(135deg,#38213b,#13080d)}
+.project-grid .project h3{font-size:19px;line-height:1.3;margin:7px 0 9px}.project-grid .project p{font-size:13px;line-height:1.7}.project-grid .tags{gap:6px}.project-grid .tag{font-size:10px;padding:4px 8px;transition:background .25s,border-color .25s}.project-grid .project:hover .tag{border-color:#ff304f55;background:#ff304f10}
+@media(max-width:950px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.project-grid{grid-template-columns:1fr}.project-grid .project{min-height:390px}.project-visual{height:130px}}
+@media(prefers-reduced-motion:reduce){.project-grid .project,.project-visual:after{transition:none!important}}
+
+
+/* ================= INTERACTIVE MOTION SYSTEM ================= */
+:root{--pointer-x:50vw;--pointer-y:50vh;--neon:rgba(101,214,196,.18)}
+body{overflow-x:hidden}
+.intro-screen{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;overflow:hidden;background:#050305;transition:opacity .9s ease,visibility .9s ease}
+.intro-screen.done{opacity:0;visibility:hidden;pointer-events:none}
+.intro-content{position:relative;z-index:2;text-align:center;animation:introRise 1.1s cubic-bezier(.16,1,.3,1) both}
+.intro-mark{width:76px;height:76px;margin:0 auto 22px;border:1px solid #ff304f77;border-radius:23px;display:grid;place-items:center;color:var(--accent);font-weight:900;font-size:25px;box-shadow:0 0 35px #ff304f2c,inset 0 0 25px #ff304f1b;transform:rotate(-8deg);animation:markPulse 2s ease-in-out infinite}
+.intro-name{font-size:clamp(48px,10vw,92px);font-weight:900;letter-spacing:.18em;line-height:1;color:#f0f7ff;text-shadow:0 0 35px #ff304f55}
+.intro-name span{color:var(--accent)}.intro-content p{font:10px ui-monospace,monospace;letter-spacing:5px;color:#8195ad;margin-top:17px}
+.intro-line{height:2px;width:min(270px,65vw);margin:25px auto 0;background:#ffffff16;overflow:hidden}.intro-line i{display:block;width:100%;height:100%;background:linear-gradient(90deg,transparent,var(--accent),#ff8798,transparent);transform:translateX(-100%);animation:introLoad 1.8s .2s ease forwards}
+.intro-orbit{position:absolute;border:1px solid #ff304f1c;border-radius:50%;width:min(75vw,650px);aspect-ratio:1;animation:orbitSpin 18s linear infinite}.orbit-two{width:min(95vw,850px);border-color:#ff879812;animation-duration:28s;animation-direction:reverse}.intro-orbit:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--accent);top:12%;left:17%;box-shadow:0 0 20px var(--accent)}
+@keyframes introRise{from{opacity:0;transform:translateY(28px) scale(.96);filter:blur(12px)}to{opacity:1;transform:none;filter:blur(0)}}@keyframes introLoad{to{transform:translateX(0)}}@keyframes orbitSpin{to{transform:rotate(360deg)}}@keyframes markPulse{50%{box-shadow:0 0 55px #ff304f55,inset 0 0 30px #ff304f33}}
+#particleCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.7}
+body>*:not(#particleCanvas):not(.cursor-glow):not(.custom-cursor):not(.scroll-progress):not(.intro-screen){position:relative;z-index:1}
+.cursor-glow{position:fixed;z-index:0;left:0;top:0;width:440px;height:440px;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(101,214,196,.105) 0%,rgba(101,214,196,.045) 32%,transparent 70%);mix-blend-mode:screen;transition:opacity .3s}
+.scroll-progress{position:fixed;z-index:1001;top:0;left:0;width:100%;height:3px;background:#ffffff0b;pointer-events:none}.scroll-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff304f,#ff8798,#ff304f);box-shadow:0 0 14px #ff304f;transition:width .08s linear}
+.custom-cursor{position:fixed;z-index:9999;top:0;left:0;width:27px;height:27px;border:1px solid #ff304fb8;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);transition:width .2s,height .2s,border-color .2s,background .2s;mix-blend-mode:screen}.custom-cursor span{position:absolute;width:4px;height:4px;border-radius:50%;background:var(--accent);left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 9px var(--accent)}.custom-cursor.hover{width:52px;height:52px;background:#ff304f1c;border-color:#ff8798}
+.reveal{filter:blur(9px);transition:opacity .85s ease,transform .85s cubic-bezier(.16,1,.3,1),filter .85s ease}.reveal.visible{filter:blur(0)}
+.card,.skill,.tech,.aboutbox,.hero-card{transform-style:preserve-3d;will-change:transform}
+.skill,.tech{position:relative;overflow:hidden}.skill:before,.tech:before{content:"";position:absolute;inset:-1px;pointer-events:none;opacity:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),#ff304f2c,transparent 55%);transition:opacity .25s}.skill:hover:before,.tech:hover:before{opacity:1}
+.btn,.actions a,.contact-links a,button{position:relative;overflow:hidden;transition:transform .25s ease,box-shadow .3s,border-color .3s}.btn:hover,button:hover{box-shadow:0 0 25px #ff304f2c;border-color:#ff304faa}
+.ripple-effect{position:absolute;border-radius:50%;pointer-events:none;transform:scale(0);background:rgba(255,255,255,.38);animation:rippleWave .65s ease-out forwards}
+@keyframes rippleWave{to{transform:scale(1);opacity:0}}
+.quick-extra{margin-top:10px;padding:12px;background:#ffffff08;border:1px solid #ffffff0d;border-radius:13px}.quick-extra b{display:block;color:var(--accent);font-size:21px}.quick-extra small{color:var(--muted)}
+.lang-switching [data-en]{animation:languageSwap .32s ease both}@keyframes languageSwap{0%{opacity:1;filter:blur(0);transform:translateY(0)}45%{opacity:0;filter:blur(5px);transform:translateY(5px)}100%{opacity:1;filter:blur(0);transform:translateY(0)}}
+@media(hover:none),(pointer:coarse){.custom-cursor,.cursor-glow{display:none!important}}
+@media(max-width:700px){.intro-orbit{width:100vw}.intro-name{letter-spacing:.1em}.quick-extra{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){.intro-screen{transition:none}.intro-content,.intro-mark,.intro-orbit,.intro-line i{animation:none!important}.intro-screen{display:none!important}#particleCanvas,.cursor-glow,.custom-cursor{display:none!important}.reveal{opacity:1!important;filter:none!important;transform:none!important}.ripple-effect{display:none}.card,.skill,.tech,.aboutbox,.hero-card,.btn{transition:none!important;transform:none!important}}
+
+
+/* ===== VIDEO-INSPIRED EDITORIAL RED DESIGN ===== */
+:root{--bg:#080608;--panel:#12090d;--panel2:#0d070a;--text:#f7f1f2;--muted:#b6a5aa;--line:#48202a;--accent:#ff304f;--accent2:#ff8798;--max:1240px}
+body{background:#080608;color:#f7f1f2;font-family:Inter,Arial,sans-serif;letter-spacing:.005em}
+body:before{background:radial-gradient(circle at 12% 20%,#a80f2c24,transparent 30%),radial-gradient(circle at 85% 72%,#7d10291c,transparent 30%)}
+#particleCanvas{opacity:.48}
+.top{background:#080608d9;border-bottom:1px solid #ff304f35;backdrop-filter:blur(18px)}
+nav{height:66px}.brand{font-size:17px;letter-spacing:2px}.brand span,.hero h1 span{color:#ff304f}
+.navlinks{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;gap:27px}.navlinks a:hover{color:#ff304f}
+button,.btn{border-radius:2px;background:#12090d;border-color:#6b2635;color:#f7f1f2;text-transform:uppercase;letter-spacing:1.1px;font-size:11px;padding:13px 18px}
+.btn.primary{background:#ff304f;border-color:#ff304f;color:#fff;box-shadow:0 8px 30px #ff304f33}
+.btn:hover,button:hover{box-shadow:0 0 30px #ff304f55;border-color:#ff304f}
+.hero-editorial-title{font-size:clamp(76px,15.7vw,205px);font-weight:950;letter-spacing:-.075em;line-height:.78;margin:40px 0 30px;color:transparent;-webkit-text-stroke:2px #ff304f;text-shadow:0 0 28px #ff304f17;white-space:nowrap;overflow:hidden}
+.hero-editorial-title span{color:#ff304f;-webkit-text-stroke:0}
+.editorial-hero{padding:10px 0 35px;display:grid;grid-template-columns:1.05fr .78fr 1fr;gap:clamp(22px,4vw,58px);align-items:center}
+.hero-copy{min-width:0}.hero-copy .eyebrow{font-family:Georgia,serif;font-style:italic;text-transform:none;letter-spacing:0;color:#f7dce1;font-size:clamp(18px,2vw,25px)}
+.hero-copy h1{font-size:clamp(54px,7vw,92px);line-height:.95;letter-spacing:-.07em;margin:8px 0 12px;font-weight:950}
+.hero-role{font:700 10px/1.5 ui-monospace,monospace;letter-spacing:1.5px;color:#ff8798;border-top:1px solid #632331;border-bottom:1px solid #632331;padding:10px 0;margin:14px 0 18px}
+.hero-copy .lead{font-size:14px;line-height:1.85;color:#b6a5aa;max-width:440px}
+.portrait-column{position:relative;min-width:0}.portrait-index{font:10px ui-monospace,monospace;letter-spacing:2px;color:#ff8798;margin:0 0 12px}
+.portrait-frame{height:clamp(270px,36vw,430px);position:relative;background:#ff304f;overflow:hidden;border:1px solid #ff647c;box-shadow:12px 14px 0 #4a101e,0 0 45px #ff304f22;display:grid;place-items:center}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:grayscale(1) contrast(1.16);mix-blend-mode:normal;position:relative;z-index:1}
+.portrait-frame:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(145deg,#ff304f1c,#08060812 60%,#08060866);mix-blend-mode:multiply}
+.portrait-frame span{font-size:clamp(75px,12vw,150px);font-weight:950;letter-spacing:-.1em;color:#16060b;text-shadow:4px 4px 0 #ff9aa9;z-index:1}.portrait-frame:not(.no-photo) span{display:none}
+.portrait-cross{position:absolute;width:9px;height:9px;border:1px solid white;z-index:3;transform:rotate(45deg)}.cross-one{top:18%;left:12%}.cross-two{bottom:17%;right:12%}
+.portrait-caption{display:flex;justify-content:space-between;gap:10px;margin-top:17px;font:9px ui-monospace,monospace;letter-spacing:1.1px}.portrait-caption b{color:#fff}.portrait-caption span{color:#ff8798;text-align:right}
+.hero-index-panel{align-self:stretch;display:flex;flex-direction:column;border-top:1px solid #ff304f;border-bottom:1px solid #632331;padding:8px 0 0}
+.index-panel-head{display:flex;justify-content:space-between;gap:10px;padding:5px 0 14px;color:#ff8798;font:10px ui-monospace,monospace;letter-spacing:1.4px}
+.index-project{position:relative;display:flex;flex-direction:column;gap:6px;padding:14px 25px 14px 0;border-top:1px solid #ffffff16;transition:padding .3s,color .3s,background .3s}
+.index-project:hover{padding-left:12px;background:#ff304f0c;color:#ff8798}.index-project small{font:9px ui-monospace,monospace;color:#ff647c;letter-spacing:1.3px}.index-project b{font-size:14px;font-weight:650}.index-project i{position:absolute;right:2px;top:50%;transform:translateY(-50%);font-style:normal;color:#ff304f}
+.index-foot{margin-top:auto;padding:15px 0 4px;display:flex;justify-content:space-between;gap:8px;color:#8f7b81;font:8px ui-monospace,monospace;letter-spacing:1px}
+.hero-metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #632331;border-bottom:1px solid #632331;margin:10px 0 0}
+.hero-metrics>div{padding:15px 18px;border-right:1px solid #632331;display:flex;flex-direction:column;gap:4px}.hero-metrics>div:first-child{padding-left:0}.hero-metrics b{font:800 27px ui-monospace,monospace;color:#ff304f}.hero-metrics span{font:9px ui-monospace,monospace;letter-spacing:1.2px;color:#a98e95}.hero-metrics .metric-note{justify-content:center;border-right:0}
+section{padding:82px 0}.section-head{margin-bottom:32px}.kicker{color:#ff304f;font:10px ui-monospace,monospace;letter-spacing:2px}.section-head h2{font-size:clamp(30px,4.2vw,49px);line-height:1.1;letter-spacing:-1.8px}.section-head p{font-size:14px;color:#b6a5aa}
+#about .section-head:before,#skills .section-head:before,#projects .section-head:before,#contact .kicker:before{content:"//";color:#ff304f;margin-right:10px;font-family:monospace}
+.about{gap:16px}.aboutbox,.card{background:linear-gradient(145deg,#160a0f,#0c0709);border:1px solid #4b202b;border-radius:2px;box-shadow:0 18px 55px #0005}.aboutbox{padding:28px}.aboutbox h3{font-size:18px}.aboutbox p,.timeline p{color:#b6a5aa;font-size:13px}.timeline{border-color:#ff304f}.timeline h3{font-size:16px}
+.subhead{font:11px ui-monospace,monospace;letter-spacing:1.7px;text-transform:uppercase;color:#ff8798;margin:34px 0 15px}.tech-grid{gap:10px}.tech{background:#10080c;border-color:#4b202b;border-radius:2px;min-height:76px}.tech:hover{border-color:#ff304f;box-shadow:0 12px 32px #ff304f1c}.tech .fallback{background:#ff304f18;color:#ff647c;border-radius:2px}.skill{background:#10080c;border-color:#4b202b;border-radius:2px}.skill:hover{border-color:#ff304f}.skill small,.tech small{color:#a98e95}
+.project-grid{gap:15px}.project-grid .project{background:linear-gradient(150deg,#170a10,#0b0709);border-color:#4b202b;border-radius:2px;min-height:420px}.project-grid .project:hover{border-color:#ff304f;box-shadow:0 25px 65px #0009,0 0 28px #ff304f1b}.project-number{color:#ff8798}.project-visual{border-radius:0;background:linear-gradient(135deg,#310d19,#10080c);border-color:#682334}.project-visual span{color:#ff8798}.project-visual b{color:#fff}.project-visual:before{border-color:#ff304f30;box-shadow:0 0 0 18px #ff304f08,0 0 0 38px #ff304f05}.project-visual i{color:#ff304f66}.tag{border-radius:0;background:#ff304f0b;border-color:#ff304f2a;color:#e8cbd1}.project .status{color:#ff647c}
+.contact{background:linear-gradient(120deg,#1b0910,#0c0709);border:1px solid #632331;border-radius:2px;padding:36px}.contact h2{font-size:clamp(28px,4vw,44px)}footer{border-color:#632331;color:#9e858c}
+.reveal{transform:translateY(34px) scale(.985);filter:blur(12px)}.reveal.visible{transform:translateY(0) scale(1);filter:blur(0)}
+.card,.skill,.tech,.aboutbox,.hero-card{border-radius:2px}.hero-card{background:#10080c;border-color:#632331}
+.cursor-glow{background:radial-gradient(circle,rgba(255,48,79,.17) 0%,rgba(255,48,79,.055) 35%,transparent 70%)}
+.custom-cursor{border-color:#ff304f;mix-blend-mode:screen}.custom-cursor span{background:#ff304f;box-shadow:0 0 12px #ff304f}.custom-cursor.hover{background:#ff304f20;border-color:#ff8798}
+.scroll-progress i{background:linear-gradient(90deg,#ff304f,#ff8798,#fff);box-shadow:0 0 14px #ff304f}
+.intro-screen{background:#080608}.intro-mark{border-color:#ff304f77;color:#ff304f;box-shadow:0 0 35px #ff304f2c,inset 0 0 25px #ff304f1b;border-radius:2px}.intro-name{text-shadow:0 0 35px #ff304f55}.intro-name span{color:#ff304f}.intro-line i{background:linear-gradient(90deg,transparent,#ff304f,#ff8798,transparent)}.intro-orbit{border-color:#ff304f1c}.intro-orbit:after{background:#ff304f;box-shadow:0 0 20px #ff304f}
+.tech-grid .tech img{filter:grayscale(.15)}
+[dir="rtl"] .index-project{padding:14px 0 14px 25px;text-align:right}[dir="rtl"] .index-project:hover{padding-right:12px;padding-left:25px}[dir="rtl"] .index-project i{right:auto;left:2px}[dir="rtl"] .hero-metrics>div{border-right:0;border-left:1px solid #632331}[dir="rtl"] .hero-metrics>div:last-child{border-left:0}[dir="rtl"] .portrait-caption{direction:rtl}[dir="rtl"] .index-panel-head,[dir="rtl"] .index-foot{direction:rtl}
+@media(max-width:980px){.editorial-hero{grid-template-columns:1fr .85fr;gap:28px}.hero-index-panel{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,1fr);column-gap:20px}.index-panel-head,.index-foot{grid-column:1/-1}.index-project{min-height:75px}.hero-editorial-title{font-size:15vw}}
+@media(max-width:650px){.wrap{width:calc(100% - 28px)}nav{height:60px}.navlinks{gap:11px;font-size:9px}.editorial-hero{grid-template-columns:1fr;gap:30px;padding-top:0}.hero-editorial-title{font-size:17vw;margin:34px 0 24px;letter-spacing:-.08em}.hero-copy h1{font-size:68px}.portrait-column{width:min(100%,390px);margin:auto}.portrait-frame{height:390px}.hero-index-panel{grid-template-columns:1fr}.index-project{min-height:0}.hero-metrics{grid-template-columns:repeat(2,1fr)}.hero-metrics>div:nth-child(2){border-right:0}[dir="rtl"] .hero-metrics>div:nth-child(2){border-left:0}.hero-metrics>div{padding:13px 10px}.hero-metrics .metric-note{min-height:65px}.section-head h2{font-size:32px}section{padding:58px 0}.project-grid{grid-template-columns:1fr}.project-grid .project{min-height:390px}.tech-grid{grid-template-columns:repeat(2,1fr)}.contact{padding:24px}}
+@media(max-width:390px){.hero-editorial-title{font-size:16.5vw}.portrait-frame{height:320px}.navlinks a:nth-child(2){display:none}.tech-grid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.hero-editorial-title,.portrait-frame,.index-project{transition:none!important}.reveal{opacity:1!important;filter:none!important;transform:none!important}}
+
+
+
+/* ===== CURSOR-PATH SECTION TRANSITIONS ===== */
+#cursorFlightLayer{position:fixed;inset:0;z-index:10020;pointer-events:none;overflow:hidden;opacity:0;visibility:hidden}
+#cursorFlightLayer.active{opacity:1;visibility:visible}
+#cursorFlightSvg{width:100%;height:100%;overflow:visible}
+#cursorFlightPath{fill:none;stroke:#ff304f;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 7px #ff304f) drop-shadow(0 0 18px #ff304f)}
+#cursorFlightArrow{fill:#fff1f3;stroke:#ff304f;stroke-width:1.6;filter:drop-shadow(0 0 8px #ff304f) drop-shadow(0 0 18px #ff304f)}
+#cursorFlightHalo{fill:#ff304f;opacity:.18;filter:blur(13px)}
+#cursorFlightLayer .flight-flash{position:absolute;inset:0;background:radial-gradient(circle at var(--flight-x,50%) var(--flight-y,50%),#ff304f20,transparent 33%);opacity:0}
+#cursorFlightLayer.active .flight-flash{animation:flightFlash .85s ease-out both}
+@keyframes flightFlash{0%{opacity:0}35%{opacity:1}100%{opacity:0}}
+section.flight-arrival .section-head,section.flight-arrival>.wrap>.contact{animation:flightArrival .85s cubic-bezier(.16,1,.3,1) both}
+@keyframes flightArrival{0%{opacity:.25;filter:blur(10px);transform:translate3d(32px,18px,0) scale(.985);clip-path:inset(0 0 45% 0)}55%{opacity:1;filter:blur(0);clip-path:inset(0)}100%{transform:none}}
+@media(max-width:700px){#cursorFlightPath{stroke-width:2}#cursorFlightArrow{transform-box:fill-box}}
+@media(prefers-reduced-motion:reduce){#cursorFlightLayer{display:none!important}section.flight-arrival .section-head,section.flight-arrival>.wrap>.contact{animation:none!important}}
+
+</style>
+</head>
+<body>
+<!-- Add your portrait image at assets/omar.jpg (create an assets folder beside this HTML file). -->
+<!-- Opening screen -->
+<div class="intro-screen" id="introScreen" aria-label="Welcome">
+  <div class="intro-orbit orbit-one"></div><div class="intro-orbit orbit-two"></div>
+  <div class="intro-content"><div class="intro-mark">OA</div><div class="intro-name">OMAR <span>ALTHEEBEH</span></div>
+  <div class="intro-line"><i></i></div><p>PORTFOLIO · 2026</p></div>
+</div>
+<canvas id="particleCanvas" aria-hidden="true"></canvas>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="custom-cursor" aria-hidden="true"><span></span></div>
+<div class="scroll-progress" aria-hidden="true"><i id="scrollProgress"></i></div>
+<div id="cursorFlightLayer" aria-hidden="true">
+  <div class="flight-flash"></div>
+  <svg id="cursorFlightSvg" viewBox="0 0 100 100" preserveAspectRatio="none">
+    <path id="cursorFlightPath" d="M0 0"/>
+    <circle id="cursorFlightHalo" cx="0" cy="0" r="15"/>
+    <path id="cursorFlightArrow" d="M0,-13 L8,10 L0,5 L-8,10 Z"/>
+  </svg>
+</div>
+<header class="top"><div class="wrap"><nav><a class="brand" href="#home">OMAR ALTHEEBEH<span>.</span></a><div class="navlinks"><a href="#about" data-en="About" data-ar="نبذة">About</a><a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a><a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></div><button id="lang" aria-label="Switch language">العربية</button></nav></div></header>
+<main>
+<div class="wrap" id="home">
+  <div class="hero-editorial-title" aria-label="Portfolio">PORTFOLIO<span>.</span></div>
+  <div class="hero editorial-hero">
+    <div class="hero-copy">
+      <div class="eyebrow" data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</div>
+      <h1 data-en="OMAR ALTHEEBEH" data-ar="OMAR ALTHEEBEH">OMAR ALTHEEBEH</h1>
+      <div class="hero-role" data-en="IT SUPPORT & DIGITAL BUILDER" data-ar="الدعم الفني وصناعة الحلول الرقمية">IT SUPPORT & DIGITAL BUILDER</div>
+      <p class="lead" data-en="An Applied Balqa University graduate with a diploma in E-Learning Technology. Interested in IT support, accurate data handling, and practical web development." data-ar="خريج جامعة البلقاء التطبيقية بدبلوم تكنولوجيا التعليم الإلكتروني، مهتم بالدعم الفني وتقنيات المعلومات وإدخال البيانات بدقة وتطوير مواقع الويب.">An Applied Balqa University graduate with a diploma in E-Learning Technology. Interested in IT support, accurate data handling, and practical web development.</p>
+      <div class="actions"><a class="btn primary" href="#projects" data-en="Explore projects ↗" data-ar="استكشف المشاريع ←">Explore projects ↗</a><a class="btn" href="#contact" data-en="Contact me" data-ar="تواصل معي">Contact me</a></div>
+    </div>
+    <div class="portrait-column">
+      <div class="portrait-index">PROFILE / 001</div>
+      <div class="portrait-frame"><img src="assets/omar.jpg" alt="OMAR ALTHEEBEH portrait" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')"><span>OA</span><i class="portrait-cross cross-one"></i><i class="portrait-cross cross-two"></i></div>
+      <div class="portrait-caption"><b>OMAR ALTHEEBEH</b><span data-en="DIGITAL PROFILE · 2026" data-ar="الملف الشخصي · 2026">DIGITAL PROFILE · 2026</span></div>
+    </div>
+    <aside class="hero-index-panel">
+      <div class="index-panel-head"><span data-en="SELECTED WORK" data-ar="أعمال مختارة">SELECTED WORK</span><span>INDEX / 07</span></div>
+      <a href="#projects" class="index-project"><small>01 — SOFTWARE</small><b data-en="Fabric Order Calculator" data-ar="حاسبة كميات طلب الأقمشة">Fabric Order Calculator</b><i>↗</i></a>
+      <a href="#projects" class="index-project"><small>02 — SYSTEMS</small><b data-en="Cashier / POS System" data-ar="نظام الكاشير ونقاط البيع">Cashier / POS System</b><i>↗</i></a>
+      <a href="#projects" class="index-project"><small>03 — AI / CONCEPT</small><b data-en="AI Problem-Solving Generator" data-ar="مولّد حلول المشكلات بالذكاء الاصطناعي">AI Problem-Solving Generator</b><i>↗</i></a>
+      <a href="#projects" class="index-project"><small>04 — SECURITY</small><b data-en="Encrypted Communication Apps" data-ar="تطبيقات التواصل المشفّر">Encrypted Communication Apps</b><i>↗</i></a>
+      <a href="#projects" class="index-project"><small>05 — WEB</small><b data-en="Advertising Websites" data-ar="مواقع نشر الإعلانات">Advertising Websites</b><i>↗</i></a>
+      <div class="index-foot"><span>JORDAN · AMMAN</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </aside>
+  </div>
+  <div class="hero-metrics"><div><b class="count" data-count="7">0</b><span data-en="FEATURED PROJECTS" data-ar="مشاريع معروضة">FEATURED PROJECTS</span></div><div><b class="count" data-count="3">0</b><span data-en="CORE FOCUS AREAS" data-ar="مجالات أساسية">CORE FOCUS AREAS</span></div><div><b class="count" data-count="2">0</b><span data-en="LANGUAGES" data-ar="اللغات">LANGUAGES</span></div><div class="metric-note"><span data-en="BUILT TO LEARN. READY TO CONTRIBUTE." data-ar="أتعلم باستمرار، ومستعد لصناعة أثر.">BUILT TO LEARN. READY TO CONTRIBUTE.</span></div></div>
+</div>
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker" data-en="A little about me" data-ar="نبذة عني">A little about me</div><h2 data-en="Practical, curious, and ready to grow." data-ar="عملي، محب للتعلّم، ومستعد للتطور.">Practical, curious, and ready to grow.</h2></div><div class="about"><div class="aboutbox reveal"><h3 data-en="My approach" data-ar="أسلوبي في العمل">My approach</h3><p data-en="I enjoy working with computers, organizing information, troubleshooting everyday technical issues, and building useful digital tools. I value accuracy, clear communication, and continuous learning." data-ar="أستمتع بالعمل على الحاسوب وتنظيم المعلومات وحل المشكلات التقنية اليومية وبناء أدوات رقمية مفيدة. أقدّر الدقة والتواصل الواضح والتعلّم المستمر.">I enjoy working with computers, organizing information, troubleshooting everyday technical issues, and building useful digital tools. I value accuracy, clear communication, and continuous learning.</p></div><div class="aboutbox reveal"><div class="timeline"><h3 data-en="Education" data-ar="التعليم">Education</h3><p data-en="Diploma in E-Learning Technology<br>Al-Balqa Applied University" data-ar="دبلوم تكنولوجيا التعليم الإلكتروني<br>جامعة البلقاء التطبيقية">Diploma in E-Learning Technology<br>Al-Balqa Applied University</p><h3 data-en="Professional interests" data-ar="الاهتمامات المهنية">Professional interests</h3><p data-en="IT support · Data entry · Excel workflows · Front-end web development" data-ar="الدعم الفني · إدخال البيانات · أعمال Excel · تطوير واجهات الويب">IT support · Data entry · Excel workflows · Front-end web development</p></div></div></div></div></section>
+<section id="skills"><div class="wrap">
+<div class="section-head reveal"><div class="kicker" data-en="Technology & practical skills" data-ar="التقنيات والمهارات العملية">Technology & practical skills</div><h2 data-en="My technical toolkit" data-ar="أدواتي ومهاراتي التقنية">My technical toolkit</h2><p data-en="Programming languages, database tools, and broad IT knowledge I have studied and worked with." data-ar="لغات برمجة وأدوات قواعد بيانات ومعرفة واسعة في مجال تقنية المعلومات تعلّمتها وعملت عليها.">Programming languages, database tools, and broad IT knowledge I have studied and worked with.</p></div>
+<h3 class="subhead reveal" data-en="Programming languages & runtime" data-ar="لغات البرمجة وبيئات التشغيل">Programming languages & runtime</h3>
+<div class="tech-grid">
+<div class="tech reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript logo"><div><b>JavaScript</b><small data-en="Programming language" data-ar="لغة برمجة">Programming language</small></div></div>
+<div class="tech reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java logo"><div><b>Java</b><small data-en="Programming language" data-ar="لغة برمجة">Programming language</small></div></div>
+<div class="tech reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js logo"><div><b>Node.js</b><small data-en="JavaScript runtime" data-ar="بيئة تشغيل JavaScript">JavaScript runtime</small></div></div>
+<div class="tech reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C sharp logo"><div><b>C#</b><small data-en=".NET ecosystem" data-ar="بيئة .NET">.NET ecosystem</small></div></div>
+<div class="tech reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C plus plus logo"><div><b>C++</b><small data-en="Programming language" data-ar="لغة برمجة">Programming language</small></div></div>
+</div>
+<h3 class="subhead reveal" data-en="Databases & office tools" data-ar="قواعد البيانات وأدوات المكتب">Databases & office tools</h3>
+<div class="tech-grid">
+<div class="tech reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="Database symbol"><div><b data-en="Databases" data-ar="قواعد البيانات">Databases</b><small data-en="Database concepts & handling" data-ar="مفاهيم قواعد البيانات والتعامل معها">Database concepts & handling</small></div></div>
+<div class="tech reveal"><div class="fallback">A</div><div><b>Microsoft Access</b><small data-en="Database application" data-ar="تطبيق قواعد بيانات">Database application</small></div></div>
+<div class="tech reveal"><div class="fallback">X</div><div><b>Microsoft Excel</b><small data-en="Spreadsheets & data" data-ar="الجداول والبيانات">Spreadsheets & data</small></div></div>
+<div class="tech reveal"><div class="fallback">W</div><div><b>Microsoft Word</b><small data-en="Documents & formatting" data-ar="المستندات والتنسيق">Documents & formatting</small></div></div>
+</div>
+<h3 class="subhead reveal" data-en="IT & digital skills" data-ar="تقنية المعلومات والمهارات الرقمية">IT & digital skills</h3>
+<div class="skills">
+<div class="skill reveal"><b>IT Fundamentals</b><small data-en="General IT knowledge" data-ar="معرفة عامة بتقنية المعلومات">General IT knowledge</small></div>
+<div class="skill reveal"><b>IT Support</b><small data-en="Troubleshooting & user support" data-ar="حل المشكلات ودعم المستخدمين">Troubleshooting & user support</small></div>
+<div class="skill reveal"><b>Windows</b><small data-en="Setup & system basics" data-ar="إعداد النظام وأساسياته">Setup & system basics</small></div>
+<div class="skill reveal"><b>HTML & CSS</b><small data-en="Web structure & styling" data-ar="بناء صفحات الويب وتنسيقها">Web structure & styling</small></div>
+<div class="skill reveal"><b>Python</b><small data-en="Fundamentals & small tools" data-ar="أساسيات وأدوات بسيطة">Fundamentals & small tools</small></div>
+<div class="skill reveal"><b>Visual Basic .NET</b><small data-en="Programming fundamentals" data-ar="أساسيات البرمجة">Programming fundamentals</small></div>
+<div class="skill reveal"><b>Photoshop</b><small data-en="Image editing" data-ar="تحرير الصور">Image editing</small></div>
+<div class="skill reveal"><b>Data Entry</b><small data-en="Accuracy & file organization" data-ar="الدقة وتنظيم الملفات">Accuracy & file organization</small></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-head reveal"><div class="kicker" data-en="Selected work · 07 projects" data-ar="نماذج من الأعمال · ٧ مشاريع">Selected work · 07 projects</div><h2 data-en="Projects that bring ideas to life" data-ar="مشاريع تحوّل الأفكار إلى واقع">Projects that bring ideas to life</h2><p data-en="A collection of personal, practical, and learning projects across software, AI, communication, data, and web experiences." data-ar="مجموعة من المشاريع الشخصية والعملية والتدريبية في البرمجيات والذكاء الاصطناعي والتواصل والبيانات والويب.">A collection of personal, practical, and learning projects across software, AI, communication, data, and web experiences.</p></div><div class="project-grid">
+<article class="card project project-feature reveal"><div class="project-top"><span class="project-number">01 / 07</span><span class="status" data-en="Personal project" data-ar="مشروع شخصي">Personal project</span></div><div class="project-visual visual-fabric"><span>01</span><b>FABRIC<br>PLANNER</b><i>▥</i></div><div class="icon">🧮</div><h3 data-en="Fabric Order Calculator" data-ar="حاسبة كميات طلب الأقمشة">Fabric Order Calculator</h3><p data-en="A desktop tool that estimates fabric order quantities using sales averages, current stock, and an adjustable coverage period." data-ar="أداة مكتبية لحساب كميات طلب الأقمشة بالاعتماد على متوسط المبيعات والمخزون الحالي وفترة تغطية قابلة للتعديل.">A desktop tool that estimates fabric order quantities using sales averages, current stock, and an adjustable coverage period.</p><div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">Excel workflows</span></div></article>
+<article class="card project reveal"><div class="project-top"><span class="project-number">02 / 07</span><span class="status" data-en="Software project" data-ar="مشروع برمجي">Software project</span></div><div class="project-visual visual-pos"><span>POS</span><b>POINT<br>OF SALE</b><i>▦</i></div><div class="icon">🧾</div><h3 data-en="Cashier / POS System" data-ar="نظام كاشير ونقاط البيع">Cashier / POS System</h3><p data-en="A cashier and point-of-sale system project. The listed technologies represent the technology stack associated with the project, not a claim that every option was used together." data-ar="مشروع نظام كاشير ونقاط بيع. التقنيات المعروضة تمثل الخيارات والتقنيات المرتبطة بالمشروع، ولا تعني استخدامها جميعاً في نظام واحد.">A cashier and point-of-sale system project. The listed technologies represent the technology stack associated with the project, not a claim that every option was used together.</p><div class="tags"><span class="tag">C# / .NET / WPF</span><span class="tag">Electron.js</span><span class="tag">React / Vue</span><span class="tag">Flutter</span><span class="tag">Node.js</span><span class="tag">Python</span><span class="tag">PostgreSQL</span></div></article>
+<article class="card project reveal"><div class="project-top"><span class="project-number">03 / 07</span><span class="status" data-en="AI project" data-ar="مشروع ذكاء اصطناعي">AI project</span></div><div class="project-visual visual-ai"><span>AI</span><b>IDEA →<br>SOLUTION</b><i>✳</i></div><div class="icon">🧠</div><h3 data-en="AI Problem-Solving Generator" data-ar="مولّد حلول المشكلات بالذكاء الاصطناعي">AI Problem-Solving Generator</h3><p data-en="An AI-based system concept designed to generate possible solutions and help users approach problems in a structured way." data-ar="نظام قائم على الذكاء الاصطناعي لتوليد حلول مقترحة ومساعدة المستخدم على التعامل مع المشكلات بطريقة منظمة.">An AI-based system concept designed to generate possible solutions and help users approach problems in a structured way.</p><div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Hugging Face</span><span class="tag">llama.cpp</span><span class="tag">C++</span><span class="tag">Rust</span><span class="tag">Go</span><span class="tag">Tauri</span><span class="tag">Flutter</span><span class="tag">SQLite</span><span class="tag">PostgreSQL</span></div></article>
+<article class="card project reveal"><div class="project-top"><span class="project-number">04 / 07</span><span class="status" data-en="Privacy-focused project" data-ar="مشروع يركز على الخصوصية">Privacy-focused project</span></div><div class="project-visual visual-secure"><span>LOCKED</span><b>PRIVATE<br>CHANNEL</b><i>⌑</i></div><div class="icon">🔐</div><h3 data-en="Encrypted Communication Apps" data-ar="تطبيقات التواصل المشفّر">Encrypted Communication Apps</h3><p data-en="Applications focused on private communication and encrypted-data workflows. Specific encryption standards are not claimed here." data-ar="تطبيقات تركز على التواصل الخاص والتعامل مع البيانات المشفّرة، دون ادعاء استخدام معيار تشفير محدد.">Applications focused on private communication and encrypted-data workflows. Specific encryption standards are not claimed here.</p><div class="tags"><span class="tag">Golang</span><span class="tag">C++</span><span class="tag">Rust</span><span class="tag">Python</span><span class="tag">SQLCipher</span><span class="tag">SQLite</span><span class="tag">PostgreSQL</span><span class="tag">Tauri</span><span class="tag">.NET MAUI</span><span class="tag">Flutter</span></div></article>
+<article class="card project reveal"><div class="project-top"><span class="project-number">05 / 07</span><span class="status" data-en="Web project" data-ar="مشروع ويب">Web project</span></div><div class="project-visual visual-ads"><span>AD / 05</span><b>POST.<br>PROMOTE.</b><i>↗</i></div><div class="icon">📣</div><h3 data-en="Advertising & Promotion Websites" data-ar="مواقع نشر الإعلانات والترويج">Advertising & Promotion Websites</h3><p data-en="Simple websites for publishing advertisements and presenting promotional content in a clear, accessible layout." data-ar="مواقع بسيطة لنشر الإعلانات وعرض المحتوى الترويجي ضمن واجهات واضحة وسهلة الاستخدام.">Simple websites for publishing advertisements and presenting promotional content in a clear, accessible layout.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Responsive Design</span></div></article>
+<article class="card project reveal"><div class="project-top"><span class="project-number">06 / 07</span><span class="status" data-en="Practical workflow" data-ar="تطبيق عملي">Practical workflow</span></div><div class="project-visual visual-data"><span>DATA</span><b>STRUCTURE<br>&amp; ORDER</b><i>▤</i></div><div class="icon">📊</div><h3 data-en="Data & Spreadsheet Organization" data-ar="تنظيم البيانات وجداول Excel">Data & Spreadsheet Organization</h3><p data-en="Organizing records and spreadsheet-based information with attention to structure, consistency, accuracy, and documentation." data-ar="تنظيم السجلات والبيانات باستخدام الجداول الإلكترونية مع الاهتمام بالهيكلة والاتساق والدقة والتوثيق.">Organizing records and spreadsheet-based information with attention to structure, consistency, accuracy, and documentation.</p><div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">Microsoft Word</span><span class="tag">Data Entry</span><span class="tag">Documentation</span></div></article>
+<article class="card project reveal"><div class="project-top"><span class="project-number">07 / 07</span><span class="status" data-en="Learning project" data-ar="مشروع تدريبي">Learning project</span></div><div class="project-visual visual-web"><span>WEB</span><b>DESIGN<br>&amp; BUILD</b><i>⌘</i></div><div class="icon">💻</div><h3 data-en="Web Development Practice" data-ar="تطبيقات تطوير الويب">Web Development Practice</h3><p data-en="Responsive web page layouts and front-end practice focused on structure, styling, and interactive user experiences." data-ar="إنشاء صفحات ويب متجاوبة والتدرّب على تطوير الواجهات الأمامية مع التركيز على الهيكلة والتنسيق والتفاعل.">Responsive web page layouts and front-end practice focused on structure, styling, and interactive user experiences.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Responsive Design</span></div></article>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact reveal"><div><div class="kicker" data-en="Let's connect" data-ar="لنتواصل">Let's connect</div><h2 data-en="Have an opportunity in mind?" data-ar="هل لديك فرصة مناسبة؟">Have an opportunity in mind?</h2><p data-en="I'm open to entry-level opportunities in IT support, data entry, and web-related roles." data-ar="منفتح على فرص للمبتدئين في الدعم الفني وإدخال البيانات والمجالات المرتبطة بتطوير الويب.">I'm open to entry-level opportunities in IT support, data entry, and web-related roles.</p></div><div class="contact-links"><a class="btn primary" href="mailto:on4340224@gmail.com" data-en="Email me" data-ar="راسلني">Email me</a><a class="btn" href="https://www.linkedin.com/in/omar-altheabeh-62a719381/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></div></section>
+</main><footer><div class="wrap"><span>© <span id="year"></span> OMAR ALTHEEBEH.</span> <span data-en="Built with care." data-ar="صُمّم بعناية.">Built with care.</span><span class="muted"> · </span><span data-en="IT Support · Data Entry · Web Development" data-ar="الدعم الفني · إدخال البيانات · تطوير الويب">IT Support · Data Entry · Web Development</span></div></footer>
+<script>
+(() => {
+  'use strict';
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const isFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const $ = (selector, root=document) => root.querySelector(selector);
+  const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
+
+  // 0) Cursor-inspired flight transitions between page sections.
+  // The glowing pointer travels on a curved SVG path, then the destination section lands with a brief editorial reveal.
+  const flightLayer = $('#cursorFlightLayer');
+  const flightSvg = $('#cursorFlightSvg');
+  const flightPath = $('#cursorFlightPath');
+  const flightArrow = $('#cursorFlightArrow');
+  const flightHalo = $('#cursorFlightHalo');
+  let flightBusy = false;
+  let lastFlightSection = '';
+  const clamp = (v,min,max)=>Math.max(min,Math.min(max,v));
+  function flyToSection(target, originEl=null, shouldScroll=true){
+    if(!target || reduceMotion || !flightLayer || flightBusy) {
+      if(target && shouldScroll) target.scrollIntoView({behavior:reduceMotion?'auto':'smooth',block:'start'});
+      return;
+    }
+    flightBusy=true;
+    const targetRect=target.getBoundingClientRect();
+    const heading=target.querySelector('.section-head h2, .section-head, h2') || target;
+    const hr=heading.getBoundingClientRect();
+    const end={x:clamp(hr.left+Math.min(hr.width*.35,180),32,innerWidth-32),y:clamp(hr.top+Math.min(hr.height*.5,45),48,innerHeight-48)};
+    let start={x:innerWidth*.5,y:innerHeight*.72};
+    if(originEl){const r=originEl.getBoundingClientRect();start={x:r.left+r.width/2,y:r.top+r.height/2};}
+    else if(isFinePointer){start={x:mouseX,y:mouseY};}
+    const dx=end.x-start.x,dy=end.y-start.y;
+    const lift=Math.max(85,Math.min(220,Math.abs(dx)*.22+Math.abs(dy)*.12));
+    const c1={x:start.x+dx*.28+(dy<0?lift:-lift),y:start.y+dy*.18-lift};
+    const c2={x:start.x+dx*.78+(dy<0?-lift:lift),y:start.y+dy*.82-lift*.25};
+    flightSvg.setAttribute('viewBox',`0 0 ${innerWidth} ${innerHeight}`);
+    const d=`M ${start.x} ${start.y} C ${c1.x} ${c1.y}, ${c2.x} ${c2.y}, ${end.x} ${end.y}`;
+    flightPath.setAttribute('d',d);
+    const length=flightPath.getTotalLength();
+    flightPath.style.strokeDasharray=length;
+    flightPath.style.strokeDashoffset=length;
+    flightLayer.style.setProperty('--flight-x',(end.x/innerWidth*100)+'%');
+    flightLayer.style.setProperty('--flight-y',(end.y/innerHeight*100)+'%');
+    flightLayer.classList.remove('active'); void flightLayer.offsetWidth; flightLayer.classList.add('active');
+    const duration=760,begin=performance.now();
+    const ease=t=>1-Math.pow(1-t,3);
+    function frame(now){
+      const t=Math.min(1,(now-begin)/duration),e=ease(t),point=flightPath.getPointAtLength(length*e);
+      const ahead=flightPath.getPointAtLength(Math.min(length,length*e+2));
+      const angle=Math.atan2(ahead.y-point.y,ahead.x-point.x)*180/Math.PI+90;
+      flightPath.style.strokeDashoffset=length*(1-e);
+      flightArrow.setAttribute('transform',`translate(${point.x} ${point.y}) rotate(${angle})`);
+      flightHalo.setAttribute('cx',point.x);flightHalo.setAttribute('cy',point.y);
+      if(t<1) requestAnimationFrame(frame);
+      else {
+        target.classList.remove('flight-arrival');void target.offsetWidth;target.classList.add('flight-arrival');
+        if(shouldScroll) target.scrollIntoView({behavior:'smooth',block:'start'});
+        setTimeout(()=>{flightLayer.classList.remove('active');target.classList.remove('flight-arrival');flightBusy=false;},520);
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+  // Intercept in-page navigation so the transition follows the actual clicked control.
+  document.addEventListener('click',e=>{
+    const link=e.target.closest('a[href^="#"]');
+    if(!link)return;
+    const id=link.getAttribute('href').slice(1),target=id && document.getElementById(id);
+    if(!target || reduceMotion)return;
+    e.preventDefault();
+    history.replaceState(null,'','#'+id);
+    flyToSection(target,link,true);
+  });
+  // Also animate the arrival when users move between sections with the wheel/trackpad.
+  if(!reduceMotion && 'IntersectionObserver' in window){
+    const sectionObserver=new IntersectionObserver(entries=>{
+      const visible=entries.filter(x=>x.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+      if(!visible)return;
+      const id=visible.target.id;
+      if(lastFlightSection && id!==lastFlightSection && !flightBusy) flyToSection(visible.target,null,false);
+      lastFlightSection=id;
+    },{threshold:[.28,.5,.72],rootMargin:'-12% 0px -18% 0px'});
+    $$('main section[id]').forEach(sec=>sectionObserver.observe(sec));
+  }
+
+
+  // 1) Animated OMAR opening screen
+  const intro = $('#introScreen');
+  if (intro && !reduceMotion) {
+    const hideIntro = () => { intro.classList.add('done'); setTimeout(() => intro.remove(), 1000); };
+    window.addEventListener('load', () => setTimeout(hideIntro, 2100), {once:true});
+    setTimeout(hideIntro, 4200);
+  } else if (intro) intro.remove();
+
+  // 2) Interactive particle network canvas
+  const canvas = $('#particleCanvas');
+  if (canvas && !reduceMotion) {
+    const ctx = canvas.getContext('2d');
+    let w=0,h=0,dpr=1,particles=[],raf=0;
+    const pointer={x:-9999,y:-9999,active:false};
+    const createParticles=()=>{
+      w=window.innerWidth;h=window.innerHeight;dpr=Math.min(window.devicePixelRatio||1,1.7);
+      canvas.width=Math.floor(w*dpr);canvas.height=Math.floor(h*dpr);
+      canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);
+      const count=Math.min(105,Math.max(38,Math.floor(w*h/14500)));
+      particles=Array.from({length:count},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.38,vy:(Math.random()-.5)*.38,r:Math.random()*1.6+.6}));
+    };
+    const draw=()=>{
+      ctx.clearRect(0,0,w,h);
+      for(let i=0;i<particles.length;i++){
+        const p=particles[i];p.x+=p.vx;p.y+=p.vy;
+        if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
+        if(pointer.active){const dx=p.x-pointer.x,dy=p.y-pointer.y,dist=Math.hypot(dx,dy);if(dist<115&&dist>0){p.x+=dx/dist*.22;p.y+=dy/dist*.22;}}
+        ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle='rgba(125,218,211,.7)';ctx.fill();
+        for(let j=i+1;j<particles.length;j++){const q=particles[j],dx=p.x-q.x,dy=p.y-q.y,dist=Math.hypot(dx,dy);if(dist<118){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle=`rgba(101,214,196,${(1-dist/118)*.19})`;ctx.lineWidth=.7;ctx.stroke();}}
+        if(pointer.active){const dx=p.x-pointer.x,dy=p.y-pointer.y,dist=Math.hypot(dx,dy);if(dist<145){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(pointer.x,pointer.y);ctx.strokeStyle=`rgba(138,168,255,${(1-dist/145)*.3})`;ctx.stroke();}}
+      }
+      raf=requestAnimationFrame(draw);
+    };
+    createParticles();draw();
+    window.addEventListener('resize',createParticles,{passive:true});
+    window.addEventListener('pointermove',e=>{pointer.x=e.clientX;pointer.y=e.clientY;pointer.active=true;},{passive:true});
+    window.addEventListener('pointerleave',()=>pointer.active=false);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf)}else if(!raf)draw();});
+  }
+
+  // 3 + 8) Cursor-following neon light and custom desktop pointer
+  const glow=$('.cursor-glow'),cursor=$('.custom-cursor');
+  let mouseX=innerWidth/2,mouseY=innerHeight/2,cursorX=mouseX,cursorY=mouseY;
+  if(isFinePointer&&!reduceMotion){
+    window.addEventListener('pointermove',e=>{mouseX=e.clientX;mouseY=e.clientY;if(glow){glow.style.left=mouseX+'px';glow.style.top=mouseY+'px';}},{passive:true});
+    const moveCursor=()=>{cursorX+=(mouseX-cursorX)*.22;cursorY+=(mouseY-cursorY)*.22;if(cursor){cursor.style.left=cursorX+'px';cursor.style.top=cursorY+'px';}requestAnimationFrame(moveCursor)};moveCursor();
+    $$('a,button,.card,.skill,.tech').forEach(el=>{el.addEventListener('pointerenter',()=>cursor?.classList.add('hover'));el.addEventListener('pointerleave',()=>cursor?.classList.remove('hover'));});
+  }
+
+  // 4) 3D tilt for projects, skills and technology cards
+  if(isFinePointer&&!reduceMotion){
+    $$('.project-grid .project,.skill,.tech').forEach(card=>{
+      card.addEventListener('pointermove',e=>{
+        const r=card.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+        const rx=((y/r.height)-.5)*-8,ry=((x/r.width)-.5)*9;
+        card.style.setProperty('--mx',x+'px');card.style.setProperty('--my',y+'px');
+        card.style.transform=`perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px)`;
+      });
+      card.addEventListener('pointerleave',()=>{card.style.transform='';});
+    });
+  }
+
+  // 5) Blur + fade + slide reveal on scroll
+  const revealItems=$$('.reveal');
+  if(!reduceMotion&&'IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+    revealItems.forEach((item,i)=>{item.style.transitionDelay=(i%4)*65+'ms';observer.observe(item);});
+  }else revealItems.forEach(item=>item.classList.add('visible'));
+
+  // 6) Animated statistics/counters
+  const counters=$$('.count');
+  const animateCounter=el=>{const target=Number(el.dataset.count||0);if(reduceMotion){el.textContent=target;return;}const start=performance.now(),duration=1150;const tick=now=>{const t=Math.min(1,(now-start)/duration),ease=1-Math.pow(1-t,3);el.textContent=Math.round(target*ease);if(t<1)requestAnimationFrame(tick);};requestAnimationFrame(tick);};
+  if('IntersectionObserver' in window&&!reduceMotion){const counterObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){animateCounter(entry.target);counterObserver.unobserve(entry.target);}}),{threshold:.65});counters.forEach(el=>counterObserver.observe(el));}else counters.forEach(animateCounter);
+
+  // 7) Magnetic buttons and ripple interaction
+  if(isFinePointer&&!reduceMotion){
+    $$('.btn,button').forEach(el=>{
+      el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);el.style.transform=`translate(${dx*.12}px,${dy*.18}px)`;});
+      el.addEventListener('pointerleave',()=>{el.style.transform='';});
+    });
+  }
+  document.addEventListener('click',e=>{
+    const target=e.target.closest('.btn,button');if(!target||reduceMotion)return;
+    const r=target.getBoundingClientRect(),size=Math.max(r.width,r.height)*1.5;
+    const ripple=document.createElement('span');ripple.className='ripple-effect';ripple.style.width=ripple.style.height=size+'px';ripple.style.left=(e.clientX-r.left-size/2)+'px';ripple.style.top=(e.clientY-r.top-size/2)+'px';target.appendChild(ripple);setTimeout(()=>ripple.remove(),700);
+  });
+
+  // 9) Smooth bilingual transition while preserving all original translations
+  const langButton=$('#lang');let lang='en',langTimer;
+  function setLang(next){
+    if(next===lang)return;lang=next;document.body.classList.add('lang-switching');
+    clearTimeout(langTimer);
+    setTimeout(()=>{
+      document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+      $$('[data-en]').forEach(el=>{const value=el.dataset[lang];if(value!==undefined)el.innerHTML=value;});
+      if(langButton)langButton.textContent=lang==='en'?'العربية':'English';
+      langTimer=setTimeout(()=>document.body.classList.remove('lang-switching'),330);
+    },100);
+  }
+  langButton?.addEventListener('click',()=>setLang(lang==='en'?'ar':'en'));
+
+  // 10) Responsive navigation, touch-safe behavior and footer year
+  const year=$('#year');if(year)year.textContent=new Date().getFullYear();
+  // 11) Scroll progress indicator
+  const progress=$('#scrollProgress');
+  const updateProgress=()=>{if(!progress)return;const max=document.documentElement.scrollHeight-innerHeight;const value=max>0?(scrollY/max)*100:0;progress.style.width=value+'%';};
+  window.addEventListener('scroll',updateProgress,{passive:true});window.addEventListener('resize',updateProgress,{passive:true});updateProgress();
+})();
+</script>
+</body></html>
